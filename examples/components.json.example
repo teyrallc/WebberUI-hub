@@ -1,0 +1,5 @@
+{
+  "registries": {
+    "@webberui": "https://webberui.com/r/{name}.json"
+  }
+}
